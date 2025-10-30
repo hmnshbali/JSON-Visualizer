@@ -1,4 +1,3 @@
-
 import React, { useState, useRef, useEffect } from "react";
 import { Container, Form, Button } from "react-bootstrap";
 import { ReactFlow, Background, Controls } from "@xyflow/react";
@@ -105,7 +104,7 @@ const isMatch = search && n.data?.path === search;
       >
         {/* Left Panel */}
         <div style={{ display: "flex", flexDirection: "column", gap: "8px", padding: "8px", height: "100%" }}>
-          <h4>Enter JSON Data</h4>
+          <h4>JSON Visualizer</h4>
           <Form.Control
             as="textarea"
             value={jsonInput}
